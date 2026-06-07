@@ -1,4 +1,4 @@
-import { localFeatures, localKpis, operationRecords } from "../data/workbench";
+import { localFeatures, localKpis, operationRecords, localBlacklist } from "../data/workbench";
 import type { OverviewResponse } from "../types";
 import { APP_CODE, APP_NAME } from "../constants/app";
 
@@ -10,5 +10,18 @@ export function createFallbackOverview(): OverviewResponse {
     features: localFeatures,
     kpis: localKpis,
     records: operationRecords,
+    blacklist: {
+      active_count: 0,
+      total_count: 0,
+      active_list: localBlacklist,
+    },
+    stats: {
+      total_users: 6,
+      total_reservations: 0,
+      completed_reservations: 0,
+      pending_reservations: 0,
+      violation_count: 0,
+      fulfillment_rate: 100,
+    },
   };
 }

@@ -1,4 +1,4 @@
-import type { FeatureItem, KpiItem, OperationRecord } from "../types";
+import type { FeatureItem, KpiItem, OperationRecord, BlacklistItem } from "../types";
 
 export const localFeatures: FeatureItem[] = [
   {
@@ -62,6 +62,12 @@ export const localKpis: KpiItem[] = [
     "value": "5",
     "trend": "需跟进",
     "tone": "neutral"
+  },
+  {
+    "label": "黑名单人数",
+    "value": "0",
+    "trend": "共 0 条记录",
+    "tone": "danger"
   }
 ];
 
@@ -107,3 +113,5 @@ export const operationRecords: OperationRecord[] = [
     "priority": "中"
   }
 ];
+
+export const localBlacklist: BlacklistItem[] = [];

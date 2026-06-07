@@ -105,6 +105,40 @@ body {
   font-weight: 800;
 }
 
+.metric-card .tone-primary {
+  color: #2f7d5b;
+}
+
+.metric-card .tone-warm {
+  color: #d98f45;
+}
+
+.metric-card .tone-cool {
+  color: #2563eb;
+}
+
+.metric-card .tone-neutral {
+  color: #6b7280;
+}
+
+.metric-card .tone-danger {
+  color: #dc2626;
+}
+
+.blacklist-panel {
+  margin-top: 26px;
+  border: 1px solid color-mix(in srgb, #dc2626 20%, transparent);
+  background: color-mix(in srgb, #fef2f2 86%, white 14%);
+  box-shadow: 0 18px 50px color-mix(in srgb, #dc2626 8%, transparent);
+  border-radius: 8px;
+  padding: 22px;
+}
+
+.blacklist-panel h3 {
+  color: #dc2626;
+  margin-bottom: 16px;
+}
+
 .feature-strip {
   display: grid;
   grid-template-columns: repeat(5, minmax(180px, 1fr));

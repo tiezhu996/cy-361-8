@@ -10,7 +10,7 @@ export function MetricGrid({ items }: MetricGridProps) {
       {items.map((item) => (
         <article className="metric-card" key={item.label}>
           <span>{item.label}</span>
-          <strong className="metric-value">{item.value}</strong>
+          <strong className={`metric-value tone-${item.tone}`}>{item.value}</strong>
           <small>{item.trend}</small>
         </article>
       ))}
